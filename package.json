@@ -1,7 +1,7 @@
 {
   "name": "camera",
   "version": "0.7.3",
-  "description": "Take pictures in Budibase 📸",
+  "description": "Take pictures in Budibase \ud83d\udcf8",
   "license": "MIT",
   "svelte": "index.js",
   "module": "dist/plugin.min.js",
@@ -28,5 +28,6 @@
     "rollup-plugin-svg": "^2.0.0",
     "rollup-plugin-terser": "^7.0.2",
     "tar": "^6.1.11"
-  }
+  },
+  "packageManager": "pnpm@11.8.0"
 }
